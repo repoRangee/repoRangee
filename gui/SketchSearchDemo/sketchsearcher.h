@@ -31,6 +31,7 @@ private:
     const std::string _rootdir;
     const std::string _fileList;
     const unsigned int _numOfResults;
+    const unsigned int _numOfViews;
 };
 
 #endif // SKETCHSEARCHER_H
